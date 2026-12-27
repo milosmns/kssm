@@ -50,7 +50,7 @@ bintray {
     websiteUrl = POM_URL
     issueTrackerUrl = POM_ISSUE_URL
     vcsUrl = POM_SCM_URL
-    licenses = ["Apache-2.0"]
+    licenses = ["OANAT-1.0"]
     publish = true
     publicDownloadNumbers = true
     // noinspection GroovyAssignabilityCheck
