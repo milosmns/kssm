@@ -2,7 +2,7 @@
 
 ![Workflow Status](https://img.shields.io/github/workflow/status/milosmns/kssm/Pre-release%20check)
 ![Code Size](https://img.shields.io/github/languages/code-size/milosmns/kssm)
-![License](https://img.shields.io/github/license/milosmns/kssm)
+[![License](https://img.shields.io/badge/License-OANAT--1.0-FA3080?logo=github&logoColor=white)](https://github.com/appifyhub/oanat-license)
 ![Download](https://img.shields.io/bintray/v/milosmns/maven/kssm?color=green)
 ![Latest Release](https://img.shields.io/github/v/release/milosmns/kssm?include_prereleases)
 ![Codacy Grade](https://img.shields.io/codacy/grade/0ed57b0d78ef467daa0f534736d6def8)
